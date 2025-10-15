@@ -1,4 +1,4 @@
-  	## KI und Gesellschaft: Eine Reflexion über Implikationen und Verantwortung
+### KI und Gesellschaft: Eine Reflexion über Implikationen und Verantwortung
 
 In der heutigen digitalen Ära stellt die KI eine zentrale Technologie dar, die unsere sozialen und beruflichen Interaktionen neu gestaltet. Dieses Kapitel regt zur Reflexion und Diskussion über die Auswirkungen der KI im Kontext Deiner Organisation und der Gesellschaft an. Wir haben 7 Aspekte identifiziert, die im Zusammenhang mit „KI und Gesellschaft“ diskutiert werden. Zu jedem Aspekt sind Fragen zur Selbstreflexion und zur Diskussion mit Deiner Lerngruppe zusammengestellt:
 
